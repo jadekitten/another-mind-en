@@ -1,0 +1,29 @@
+ANOTHER MIND - ENGLISH VERSION - DEBUG CODES
+
+1. DEBUG START MENU (button code, no cheat device needed)
+   On the title screen, hold L1 + R1 and press Square.
+   Up / Down choose, Circle selects.
+
+   Debug Flag ON / OFF   the developers' small test scene (both start the same scene)
+   Chapter Menu          start any chapter, 1 to 9 and A (A is chapter 10)
+                         Break Menu further down: start from a break point in a chapter (not tested)
+                         Right / Left move by 10, Circle starts, Cross goes back
+   New Game              a normal new game
+   Load Game             the load screen
+   Config                an extra menu: movie, personality test, Hitomi's room, title screen
+
+   Chapters started this way begin with an empty notebook. Use another save slot for them.
+
+2. IN-GAME DEBUG TOOLS
+   They work after starting from the debug menu, or with this cheat code in any game:
+
+      8012C994 0001
+
+   L2 / R2   step through the information pages (script, picture, portraits, text boxes)
+   L1 / R1   change the picture shown on that page
+   Start     open or close the debug menu (step, label, watch, flags and more)
+
+   In the inner-voice scenes, where you talk to Hitomi, the information pages may
+   not appear. The Start menu still works there.
+
+   They can break the scene you are in, so save first. Turn the cheat code off to play normally.

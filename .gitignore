@@ -1,0 +1,10 @@
+# User-supplied game images and generated output
+/*.bin
+/*.cue
+*.log
+
+# Python / editor detritus
+__pycache__/
+*.py[cod]
+*.tmp
+*.bak
